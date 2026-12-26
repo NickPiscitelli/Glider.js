@@ -183,7 +183,6 @@
       mouseleave: mouseup,
       mousedown: function (e) {
         e.preventDefault()
-        e.stopPropagation()
         _.mouseDown = e.clientX
         _.ele.classList.add('drag')
         _.move = false
